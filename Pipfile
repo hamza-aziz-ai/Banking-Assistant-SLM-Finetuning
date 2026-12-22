@@ -15,7 +15,7 @@ jupyter = ">=1.0"
 nbconvert = ">=7.16"
 ipykernel = ">=6.29"
 # Core ML stack for LoRA/QLoRA fine-tuning and inference (Tasks 2-5).
-transformers = ">=4.44"
+transformers = ">=5.25.0"
 accelerate = ">=0.33"
 peft = ">=0.12"
 bitsandbytes = ">=0.43"
